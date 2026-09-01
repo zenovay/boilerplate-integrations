@@ -15,7 +15,7 @@
     "vite": "^8.1.5"
   },
   "devDependencies": {
-    "svelte-check": "^4.3.4",
+    "svelte-check": "^4.7.6",
     "typescript": "^5.9.3"
   }
 }
